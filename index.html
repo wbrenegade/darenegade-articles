@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- ═══ PRIMARY SEO ═══ -->
+  <title>Da Renegade | Official Hip-Hop Artist Website | darenegade.com</title>
+  <meta name="description" content="Da Renegade — independent hip-hop and rap artist. Stream music on Spotify, Apple Music, SoundCloud, and YouTube. Real stories. Raw sound. Official site: darenegade.com">
+  <meta name="keywords" content="Da Renegade, darenegade, hip hop artist, rap music, independent rapper, stream hip hop, new rap music, underground hip hop">
+  <meta name="author" content="Da Renegade">
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://darenegade.com/">
+
+  <!-- ═══ OPEN GRAPH (Facebook, Discord, LinkedIn) ═══ -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://darenegade.com/">
+  <meta property="og:title" content="Da Renegade | Official Hip-Hop Artist">
+  <meta property="og:description" content="Stream Da Renegade on Spotify, Apple Music, SoundCloud & YouTube. Real stories. Raw sound.">
+  <meta property="og:image" content="https://darenegade.com/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:site_name" content="Da Renegade">
+  <meta property="og:locale" content="en_US">
+
+  <!-- ═══ TWITTER CARD ═══ -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://darenegade.com/">
+  <meta name="twitter:title" content="Da Renegade | Official Hip-Hop Artist">
+  <meta name="twitter:description" content="Stream Da Renegade on Spotify, Apple Music, SoundCloud & YouTube. Real stories. Raw sound.">
+  <meta name="twitter:image" content="https://darenegade.com/images/og-image.jpg">
+
+  <!-- ═══ JSON-LD STRUCTURED DATA ═══ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "MusicGroup",
+    "name": "Da Renegade",
+    "alternateName": "darenegade",
+    "url": "https://darenegade.com",
+    "description": "Da Renegade is an independent hip-hop and rap artist known for authentic storytelling and raw sound.",
+    "genre": ["Hip-Hop", "Rap", "Underground Hip-Hop"],
+    "sameAs": [
+      "https://open.spotify.com/artist/REPLACE_WITH_SPOTIFY_ID",
+      "https://music.apple.com/us/artist/REPLACE_WITH_APPLE_ID",
+      "https://soundcloud.com/REPLACE_WITH_SOUNDCLOUD",
+      "https://youtube.com/@REPLACE_WITH_YOUTUBE"
+    ]
+  }
+  </script>
+
+  <!-- ═══ PERFORMANCE ═══ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" media="print" onload="this.media='all'">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Favicon placeholder — replace with your actual favicon -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎤</text></svg>">
+</head>
+
+<body>
+
+  <!-- ═══════════════════════════════════════
+       NAVIGATION
+  ════════════════════════════════════════════ -->
+  <nav class="nav" id="nav" aria-label="Main navigation">
+    <div class="nav__container">
+      <a href="#hero" class="nav__logo" aria-label="Da Renegade home">
+        <span class="nav__logo-text">DA RENEGADE</span>
+      </a>
+
+      <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#music" class="nav__link">Music</a></li>
+        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="#contact" class="nav__link nav__link--cta">Booking</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════
+         HERO
+    ════════════════════════════════════════════ -->
+    <section class="hero" id="hero" aria-label="Hero section">
+      <div class="hero__noise"></div>
+      <div class="hero__gradient"></div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal">OFFICIAL ARTIST SITE</p>
+        <h1 class="hero__title reveal" aria-label="Da Renegade">
+          <span class="hero__title-da">DA</span>
+          <span class="hero__title-renegade glitch" data-text="RENEGADE">RENEGADE</span>
+        </h1>
+        <p class="hero__tagline reveal">Real Stories. <span class="accent-gold">Raw Sound.</span></p>
+        <div class="hero__ctas reveal">
+          <a href="#music" class="btn btn--primary">
+            <i class="fas fa-play" aria-hidden="true"></i> Stream Now
+          </a>
+          <a href="https://open.spotify.com/artist/REPLACE_WITH_SPOTIFY_ID" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
+            <i class="fab fa-spotify" aria-hidden="true"></i> Spotify
+          </a>
+        </div>
+      </div>
+
+      <a href="#music" class="hero__scroll" aria-label="Scroll to music section">
+        <span class="hero__scroll-text">SCROLL</span>
+        <i class="fas fa-chevron-down" aria-hidden="true"></i>
+      </a>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         MUSIC / STREAMING
+    ════════════════════════════════════════════ -->
+    <section class="section music" id="music" aria-labelledby="music-heading">
+      <div class="section__container">
+        <div class="section__header reveal">
+          <span class="section__label">STREAM THE MUSIC</span>
+          <h2 class="section__title" id="music-heading">Find Da Renegade<br><span class="accent-red">Everywhere</span></h2>
+          <p class="section__desc">Available on all major platforms. Pick your favorite and hit play.</p>
+        </div>
+
+        <div class="platforms reveal">
+
+          <a href="https://open.spotify.com/artist/REPLACE_WITH_SPOTIFY_ID"
+             class="platform platform--spotify"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Listen to Da Renegade on Spotify">
+            <div class="platform__icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12 0C5.4 0 0 5.4 0 12s5.4 12 12 12 12-5.4 12-12S18.66 0 12 0zm5.521 17.34c-.24.359-.66.48-1.021.24-2.82-1.74-6.36-2.101-10.561-1.141-.418.122-.779-.179-.899-.539-.12-.421.18-.78.54-.9 4.56-1.021 8.52-.6 11.64 1.32.42.18.479.659.301 1.02zm1.44-3.3c-.301.42-.841.6-1.262.3-3.239-1.98-8.159-2.58-11.939-1.38-.479.12-1.02-.12-1.14-.6-.12-.48.12-1.021.6-1.141C9.6 9.9 15 10.561 18.72 12.84c.361.181.54.78.241 1.2zm.12-3.36C15.24 8.4 8.82 8.16 5.16 9.301c-.6.179-1.2-.181-1.38-.721-.18-.601.18-1.2.72-1.381 4.26-1.26 11.28-1.02 15.721 1.621.539.3.719 1.02.419 1.56-.299.421-1.02.599-1.559.3z"/>
+              </svg>
+            </div>
+            <div class="platform__info">
+              <span class="platform__name">Spotify</span>
+              <span class="platform__action">Listen Now <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="https://music.apple.com/us/artist/REPLACE_WITH_APPLE_ID"
+             class="platform platform--apple"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Listen to Da Renegade on Apple Music">
+            <div class="platform__icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.994 6.124a9.23 9.23 0 00-.24-2.19c-.317-1.31-1.062-2.31-2.18-3.043a6.303 6.303 0 00-1.877-.726 10.496 10.496 0 00-1.564-.211c-.05-.004-.099-.01-.148-.013H5.944l-.05.006-.109.008a9.554 9.554 0 00-1.499.191 6.377 6.377 0 00-2.525 1.155 5.777 5.777 0 00-1.342 1.532 6.232 6.232 0 00-.762 2.254 10.958 10.958 0 00-.147 1.796l-.003.061v11.093l.003.054c.009.609.066 1.215.171 1.812.293 1.607 1.154 2.797 2.56 3.503a7.066 7.066 0 002.236.613c.696.084 1.395.107 2.093.102l.065.003h11.04l.12-.003a8.203 8.203 0 001.828-.225 5.777 5.777 0 002.897-1.559 6.165 6.165 0 001.349-2.44c.198-.686.283-1.392.304-2.101l.003-.063V6.124zm-6.5 7.376a2.5 2.5 0 01-3.5 2.29V9.25a2.5 2.5 0 013.5 2.25v2zm-3.5-4.79V7.5a1 1 0 00-1.5-.87l-5 2.89a1 1 0 00-.5.87v5.22a2.5 2.5 0 101.5 2.29v-4.96l4-2.31z"/>
+              </svg>
+            </div>
+            <div class="platform__info">
+              <span class="platform__name">Apple Music</span>
+              <span class="platform__action">Listen Now <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="https://soundcloud.com/REPLACE_WITH_SOUNDCLOUD"
+             class="platform platform--soundcloud"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Listen to Da Renegade on SoundCloud">
+            <div class="platform__icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M1.175 12.225c-.15 0-.254.097-.267.248l-.329 2.33.329 2.333c.013.14.117.238.267.238.144 0 .251-.098.262-.238l.371-2.333-.371-2.33c-.011-.151-.118-.248-.262-.248zm2.79-.724c-.171 0-.302.128-.31.3l-.287 3.054.287 3.057c.008.172.139.3.31.3.172 0 .302-.128.31-.3l.327-3.057-.327-3.054c-.008-.172-.138-.3-.31-.3zm2.79-.725c-.192 0-.344.152-.347.344l-.247 3.779.247 3.78c.003.192.155.344.347.344.191 0 .343-.152.346-.344l.28-3.78-.28-3.779c-.003-.192-.155-.344-.346-.344zm2.79.724c-.21 0-.382.171-.382.383l-.208 3.055.208 3.057c0 .211.172.382.382.382.211 0 .382-.171.382-.382l.237-3.057-.237-3.055c0-.212-.171-.383-.382-.383zm2.79.362c-.23 0-.42.189-.421.42l-.167 2.693.167 2.694c.001.231.191.421.421.421.231 0 .421-.19.421-.421l.19-2.694-.19-2.693c0-.231-.19-.42-.421-.42zm2.79-.725c-.25 0-.459.208-.46.46l-.127 3.418.127 3.42c.001.251.21.459.46.459.251 0 .459-.208.46-.459l.144-3.42-.144-3.418c-.001-.252-.209-.46-.46-.46zm2.79.724c-.27 0-.498.228-.498.5l-.087 2.694.087 2.694c0 .271.228.5.498.5.271 0 .499-.229.499-.5l.099-2.694-.099-2.694c0-.272-.228-.5-.499-.5zm7.17-3.46c-.193 0-.377.033-.549.093-.266-3.01-2.754-5.352-5.805-5.352-1.073 0-2.07.301-2.913.825-.316.203-.4.43-.403.633v10.564c.003.21.178.38.388.388h9.282c1.141 0 2.065-.924 2.065-2.065 0-1.141-.924-2.065-2.065-2.065z"/>
+              </svg>
+            </div>
+            <div class="platform__info">
+              <span class="platform__name">SoundCloud</span>
+              <span class="platform__action">Listen Now <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+          <a href="https://youtube.com/@REPLACE_WITH_YOUTUBE"
+             class="platform platform--youtube"
+             target="_blank"
+             rel="noopener noreferrer"
+             aria-label="Watch Da Renegade on YouTube">
+            <div class="platform__icon">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M23.498 6.186a3.016 3.016 0 00-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 00.502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 002.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 002.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+              </svg>
+            </div>
+            <div class="platform__info">
+              <span class="platform__name">YouTube</span>
+              <span class="platform__action">Watch Now <i class="fas fa-arrow-right" aria-hidden="true"></i></span>
+            </div>
+          </a>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         LATEST RELEASE (Banner CTA)
+    ════════════════════════════════════════════ -->
+    <section class="release" aria-labelledby="release-heading">
+      <div class="release__container reveal">
+        <div class="release__text">
+          <span class="release__label">NEW MUSIC</span>
+          <h2 class="release__title" id="release-heading">Latest Drop</h2>
+          <p class="release__desc">Add "REPLACE WITH YOUR SONG/ALBUM TITLE" to your playlist — out now on all platforms.</p>
+        </div>
+        <a href="https://open.spotify.com/artist/REPLACE_WITH_SPOTIFY_ID" class="btn btn--gold" target="_blank" rel="noopener noreferrer">
+          <i class="fas fa-play-circle" aria-hidden="true"></i> Stream Now
+        </a>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         ABOUT
+    ════════════════════════════════════════════ -->
+    <section class="section about" id="about" aria-labelledby="about-heading">
+      <div class="section__container about__grid">
+
+        <div class="about__image reveal">
+          <div class="about__image-wrapper">
+            <!-- Replace src with your actual artist photo -->
+            <img
+              src="images/artist-photo.jpg"
+              alt="Da Renegade — Hip-Hop Artist"
+              width="500"
+              height="600"
+              loading="lazy"
+              onerror="this.parentElement.classList.add('about__image-wrapper--placeholder')"
+            >
+            <div class="about__image-accent"></div>
+          </div>
+        </div>
+
+        <div class="about__content reveal">
+          <span class="section__label">THE ARTIST</span>
+          <h2 class="section__title" id="about-heading">Da <span class="accent-red">Renegade</span></h2>
+
+          <!-- Replace this bio with your own story -->
+          <p class="about__bio">
+            Da Renegade is an independent hip-hop artist who refuses to follow the script.
+            Born from the streets and built on authenticity, every track is a raw, unfiltered
+            look at real life — the struggles, the grind, and the rise.
+          </p>
+          <p class="about__bio">
+            With an unmistakable flow and lyrics that cut deep, Da Renegade is carving out
+            a lane that's entirely his own. No industry games. No compromises. Just music
+            that speaks the truth.
+          </p>
+
+          <div class="about__stats">
+            <div class="stat">
+              <span class="stat__number accent-gold">100%</span>
+              <span class="stat__label">Independent</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number accent-gold">4</span>
+              <span class="stat__label">Platforms</span>
+            </div>
+            <div class="stat">
+              <span class="stat__number accent-gold">∞</span>
+              <span class="stat__label">No Limits</span>
+            </div>
+          </div>
+
+          <a href="#contact" class="btn btn--primary">Work With Me</a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CONTACT / BOOKING
+    ════════════════════════════════════════════ -->
+    <section class="section contact" id="contact" aria-labelledby="contact-heading">
+      <div class="section__container">
+        <div class="section__header reveal">
+          <span class="section__label">GET IN TOUCH</span>
+          <h2 class="section__title" id="contact-heading">Booking &amp; <span class="accent-red">Collabs</span></h2>
+          <p class="section__desc">For show bookings, features, press, or brand deals — reach out below.</p>
+        </div>
+
+        <div class="contact__grid reveal">
+          <div class="contact__info">
+            <div class="contact__item">
+              <i class="fas fa-envelope contact__icon" aria-hidden="true"></i>
+              <div>
+                <strong>Email</strong>
+                <!-- Replace with your actual booking email -->
+                <a href="mailto:booking@darenegade.com" class="contact__link">booking@darenegade.com</a>
+              </div>
+            </div>
+            <div class="contact__socials">
+              <strong class="contact__socials-label">Follow the Movement</strong>
+              <div class="socials">
+                <a href="https://open.spotify.com/artist/REPLACE_WITH_SPOTIFY_ID" class="social social--spotify" target="_blank" rel="noopener noreferrer" aria-label="Spotify">
+                  <i class="fab fa-spotify" aria-hidden="true"></i>
+                </a>
+                <a href="https://music.apple.com/us/artist/REPLACE_WITH_APPLE_ID" class="social social--apple" target="_blank" rel="noopener noreferrer" aria-label="Apple Music">
+                  <i class="fab fa-apple" aria-hidden="true"></i>
+                </a>
+                <a href="https://soundcloud.com/REPLACE_WITH_SOUNDCLOUD" class="social social--soundcloud" target="_blank" rel="noopener noreferrer" aria-label="SoundCloud">
+                  <i class="fab fa-soundcloud" aria-hidden="true"></i>
+                </a>
+                <a href="https://youtube.com/@REPLACE_WITH_YOUTUBE" class="social social--youtube" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                  <i class="fab fa-youtube" aria-hidden="true"></i>
+                </a>
+                <a href="https://instagram.com/REPLACE_WITH_INSTAGRAM" class="social social--instagram" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                  <i class="fab fa-instagram" aria-hidden="true"></i>
+                </a>
+                <a href="https://twitter.com/REPLACE_WITH_TWITTER" class="social social--twitter" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter">
+                  <i class="fab fa-x-twitter" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact__form" id="contactForm" novalidate>
+            <div class="form__group">
+              <label class="form__label" for="name">Name</label>
+              <input class="form__input" type="text" id="name" name="name" placeholder="Your name" required autocomplete="name">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="email">Email</label>
+              <input class="form__input" type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email">
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="subject">Subject</label>
+              <select class="form__input form__select" id="subject" name="subject">
+                <option value="">Select inquiry type</option>
+                <option value="booking">Show / Event Booking</option>
+                <option value="feature">Feature / Collab</option>
+                <option value="press">Press / Interview</option>
+                <option value="brand">Brand Deal</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="message">Message</label>
+              <textarea class="form__input form__textarea" id="message" name="message" placeholder="Tell me about the opportunity..." rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary btn--full">
+              <i class="fas fa-paper-plane" aria-hidden="true"></i> Send Message
+            </button>
+            <p class="form__note">
+              This form currently requires a backend to send. See the README for setup instructions,
+              or replace with a <a href="https://formspree.io" target="_blank" rel="noopener noreferrer">Formspree</a> link.
+            </p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+  ════════════════════════════════════════════ -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer__container">
+      <div class="footer__top">
+        <a href="#hero" class="footer__logo" aria-label="Back to top">DA RENEGADE</a>
+        <div class="socials socials--footer">
+          <a href="https://open.spotify.com/artist/REPLACE_WITH_SPOTIFY_ID" class="social" target="_blank" rel="noopener noreferrer" aria-label="Spotify"><i class="fab fa-spotify" aria-hidden="true"></i></a>
+          <a href="https://music.apple.com/us/artist/REPLACE_WITH_APPLE_ID" class="social" target="_blank" rel="noopener noreferrer" aria-label="Apple Music"><i class="fab fa-apple" aria-hidden="true"></i></a>
+          <a href="https://soundcloud.com/REPLACE_WITH_SOUNDCLOUD" class="social" target="_blank" rel="noopener noreferrer" aria-label="SoundCloud"><i class="fab fa-soundcloud" aria-hidden="true"></i></a>
+          <a href="https://youtube.com/@REPLACE_WITH_YOUTUBE" class="social" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+          <a href="https://instagram.com/REPLACE_WITH_INSTAGRAM" class="social" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="https://twitter.com/REPLACE_WITH_TWITTER" class="social" target="_blank" rel="noopener noreferrer" aria-label="X / Twitter"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p class="footer__copy">&copy; <span id="year"></span> Da Renegade. All rights reserved.</p>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#music" class="footer__nav-link">Music</a>
+          <a href="#about" class="footer__nav-link">About</a>
+          <a href="#contact" class="footer__nav-link">Booking</a>
+        </nav>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
