@@ -67,10 +67,56 @@ document.querySelectorAll('a[href^="#"]').forEach(anchor => {
 const yearEl = document.getElementById('year');
 if (yearEl) yearEl.textContent = new Date().getFullYear();
 
-/* ─── CONTACT FORM (placeholder handler) ────────────────── */
+/* ─── LIGHTBOX ───────────────────────────────────────────── */
+const lightbox     = document.getElementById('lightbox');
+const lightboxImg  = document.getElementById('lightboxImg');
+const lightboxClose = document.getElementById('lightboxClose');
+const lightboxPrev = document.getElementById('lightboxPrev');
+const lightboxNext = document.getElementById('lightboxNext');
+const galleryItems = Array.from(document.querySelectorAll('[data-lightbox]'));
+let currentIndex = 0;
+
+function openLightbox(index) {
+  currentIndex = index;
+  const item = galleryItems[index];
+  lightboxImg.src = item.href;
+  lightboxImg.alt = item.querySelector('img').alt;
+  lightbox.classList.add('open');
+  lightbox.setAttribute('aria-hidden', 'false');
+  document.body.style.overflow = 'hidden';
+}
+function closeLightbox() {
+  lightbox.classList.remove('open');
+  lightbox.setAttribute('aria-hidden', 'true');
+  document.body.style.overflow = '';
+  setTimeout(() => { lightboxImg.src = ''; }, 300);
+}
+function showNext() { openLightbox((currentIndex + 1) % galleryItems.length); }
+function showPrev() { openLightbox((currentIndex - 1 + galleryItems.length) % galleryItems.length); }
+
+if (lightbox) {
+  galleryItems.forEach((item, i) => {
+    item.addEventListener('click', (e) => { e.preventDefault(); openLightbox(i); });
+  });
+  lightboxClose.addEventListener('click', closeLightbox);
+  lightboxPrev.addEventListener('click', showPrev);
+  lightboxNext.addEventListener('click', showNext);
+  lightbox.addEventListener('click', (e) => { if (e.target === lightbox) closeLightbox(); });
+  document.addEventListener('keydown', (e) => {
+    if (!lightbox.classList.contains('open')) return;
+    if (e.key === 'Escape')    closeLightbox();
+    if (e.key === 'ArrowRight') showNext();
+    if (e.key === 'ArrowLeft')  showPrev();
+  });
+}
+
+/* ─── CONTACT FORM ────────────────────────────────────────
+   Set the <form action="https://formspree.io/f/YOUR_ID"> in index.html
+   once a Formspree endpoint exists. Until then this submits nowhere,
+   so we tell visitors to email directly instead of faking a success. */
 const contactForm = document.getElementById('contactForm');
 if (contactForm) {
-  contactForm.addEventListener('submit', (e) => {
+  contactForm.addEventListener('submit', async (e) => {
     e.preventDefault();
 
     const btn = contactForm.querySelector('button[type="submit"]');
@@ -90,20 +136,39 @@ if (contactForm) {
       return;
     }
 
-    /* Simulate submission — replace with Formspree fetch or backend call */
+    const endpoint = contactForm.getAttribute('action');
+    if (!endpoint) {
+      showFormMessage('This form isn\'t connected yet — please email booking@darenegade.com directly.', 'error');
+      return;
+    }
+
     btn.disabled = true;
     btn.innerHTML = '<i class="fas fa-spinner fa-spin"></i> Sending...';
 
-    setTimeout(() => {
-      btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
-      showFormMessage('Message received. I\'ll get back to you ASAP.', 'success');
-      contactForm.reset();
+    try {
+      const response = await fetch(endpoint, {
+        method: 'POST',
+        headers: { 'Accept': 'application/json' },
+        body: new FormData(contactForm)
+      });
+
+      if (response.ok) {
+        btn.innerHTML = '<i class="fas fa-check"></i> Message Sent!';
+        showFormMessage('Message received. I\'ll get back to you ASAP.', 'success');
+        contactForm.reset();
+      } else {
+        throw new Error('Form submission failed');
+      }
+    } catch (err) {
+      btn.innerHTML = originalText;
+      showFormMessage('Something went wrong — please email booking@darenegade.com directly.', 'error');
+    } finally {
       setTimeout(() => {
         btn.disabled = false;
         btn.innerHTML = originalText;
         removeFormMessage();
       }, 4000);
-    }, 1400);
+    }
   });
 }
 
