@@ -450,6 +450,48 @@ ul  { list-style: none; }
 .platform--soundcloud .platform__icon { color: #ff5500; }
 .platform--youtube   .platform__icon { color: #FF0000; }
 
+/* ─── PLAYABLE TRACKS ─────────────────────────────────────── */
+.tracks-header {
+  text-align: center;
+  margin: 3.5rem 0 1.75rem;
+}
+.tracks-header__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.6rem, 3.5vw, 2.5rem);
+  letter-spacing: 0.02em;
+}
+
+.tracks {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+}
+.track {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+  padding: 1.1rem 1.5rem;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition);
+}
+.track:hover { border-color: var(--accent-gold); }
+.track__info {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  min-width: 200px;
+}
+.track__icon { color: var(--accent-gold); font-size: 1.1rem; }
+.track__title { font-weight: 700; letter-spacing: 0.01em; }
+.track__player {
+  flex: 1;
+  min-width: 240px;
+  height: 40px;
+}
+
 /* ─── LATEST RELEASE BANNER ──────────────────────────────── */
 .release {
   background: linear-gradient(135deg, var(--accent-red-dim) 0%, #1a0a08 100%);
