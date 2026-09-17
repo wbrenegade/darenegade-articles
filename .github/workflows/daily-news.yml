@@ -1,0 +1,48 @@
+name: Daily Hip-Hop News Roundup
+
+on:
+  schedule:
+    # 14:00 UTC daily (~9am Central). GitHub may delay scheduled runs slightly under load.
+    - cron: '0 14 * * *'
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-news
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Generate today's article
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: npm run news:generate
+
+      - name: Commit and push if there are changes
+        run: |
+          git config user.name "darenegade-news-bot"
+          git config user.email "actions@users.noreply.github.com"
+          shopt -s nullglob
+          git add news/ sitemap.xml ./*.txt
+          if git diff --cached --quiet; then
+            echo "No new article today — nothing to commit."
+          else
+            git commit -m "Add daily hip-hop news roundup"
+            git push
+          fi

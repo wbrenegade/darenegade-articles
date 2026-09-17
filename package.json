@@ -1,0 +1,13 @@
+{
+  "name": "darenegade-website",
+  "private": true,
+  "type": "module",
+  "description": "Static site for darenegade.com, including the automated hip-hop news roundup generator.",
+  "scripts": {
+    "news:generate": "node scripts/news/generate-article.mjs"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.32.1",
+    "rss-parser": "^3.13.0"
+  }
+}

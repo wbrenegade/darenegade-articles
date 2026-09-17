@@ -110,6 +110,25 @@ fetch('https://formspree.io/f/YOUR_FORM_ID', {
 
 ---
 
+## Automated Hip-Hop News Roundup
+
+`/news/` is a self-updating section: a daily GitHub Action reads real RSS feeds from Billboard, XXL, Rolling Stone and Pitchfork, finds the story getting the most cross-outlet coverage, and has Claude write an **original commentary/roundup** article about it (never a scrape or rewrite of the source text — only headlines + short RSS summaries go in, and every article credits and links its sources). This is deliberately *not* a scrape-and-republish bot: Google's spam policies specifically penalize auto-generated/scraped content, and a small artist site doing that risks a domain-wide ranking penalty instead of the visibility this is meant to build.
+
+**One-time setup:**
+1. Point `origin` at a real GitHub repo (it's currently the placeholder `YOURGITHUBUSERNAME`) and enable GitHub Pages on it, per Step 3 above.
+2. In the repo's **Settings → Secrets and variables → Actions**, add a secret named `ANTHROPIC_API_KEY` (get one at [console.anthropic.com](https://console.anthropic.com)).
+3. That's it — `.github/workflows/daily-news.yml` runs daily at 14:00 UTC, and can also be triggered manually from the **Actions** tab (**Run workflow**) to test it.
+
+**Run it locally** (e.g. to preview before relying on the schedule):
+```
+ANTHROPIC_API_KEY=sk-... npm run news:generate
+```
+If no un-covered story is found in the last 72 hours, it logs that and exits without publishing — it never forces out a low-quality article just to hit "daily."
+
+**On indexing:** Google retired its sitemap ping endpoint in 2023, and its Indexing API is restricted by Google's own terms to job-posting/livestream pages — using it for regular articles violates that policy and isn't reliable anyway. So the pipeline does the things that actually work for Google: it keeps `sitemap.xml` and each article's metadata fresh so Googlebot's normal crawl (already pointed at the sitemap via `robots.txt`) picks new pages up quickly, plus it pings [IndexNow](https://www.indexnow.org/) (Bing, Yandex and others) for instant discovery there. For Google specifically, the fastest path for a brand-new page is still manually using **Search Console → URL Inspection → Request Indexing** the first few times.
+
+---
+
 ## SEO Checklist (already built in)
 
 - [x] Title tag optimized for "Da Renegade hip-hop artist"
