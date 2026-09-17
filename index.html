@@ -6,7 +6,7 @@
 
   <!-- ═══ PRIMARY SEO ═══ -->
   <title>Da Renegade | Official Hip-Hop Artist Website | darenegade.com</title>
-  <meta name="description" content="Da Renegade — independent hip-hop and rap artist. Stream &quot;It's My Turn&quot; on Spotify and Apple Music. Built Different. Made Different. Official site: darenegade.com">
+  <meta name="description" content="Da Renegade — independent hip-hop and rap artist. Preview the upcoming album To The Top and hear standout tracks before it drops. Built Different. Made Different.">
   <meta name="keywords" content="Da Renegade, darenegade, hip hop artist, rap music, independent rapper, It's My Turn, stream hip hop, underground hip hop">
   <meta name="author" content="Da Renegade">
   <meta name="robots" content="index, follow">
@@ -16,8 +16,8 @@
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://darenegade.com/">
   <meta property="og:title" content="Da Renegade | Official Hip-Hop Artist">
-  <meta property="og:description" content="Stream Da Renegade on Spotify & Apple Music. Built Different. Made Different.">
-  <meta property="og:image" content="https://darenegade.com/images/album-its-my-turn.png">
+  <meta property="og:description" content="Preview To The Top, the upcoming album from Da Renegade—and hear the standout tracks before it drops.">
+  <meta property="og:image" content="https://darenegade.com/audio/To%20The%20Top/album%20cover.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="1200">
   <meta property="og:site_name" content="Da Renegade">
@@ -27,8 +27,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:url" content="https://darenegade.com/">
   <meta name="twitter:title" content="Da Renegade | Official Hip-Hop Artist">
-  <meta name="twitter:description" content="Stream Da Renegade on Spotify & Apple Music. Built Different. Made Different.">
-  <meta name="twitter:image" content="https://darenegade.com/images/album-its-my-turn.png">
+  <meta name="twitter:description" content="Preview To The Top, the upcoming album from Da Renegade—and hear the standout tracks before it drops.">
+  <meta name="twitter:image" content="https://darenegade.com/audio/To%20The%20Top/album%20cover.png">
 
   <!-- ═══ JSON-LD STRUCTURED DATA ═══ -->
   <script type="application/ld+json">
@@ -40,11 +40,19 @@
     "url": "https://darenegade.com",
     "description": "Da Renegade is an independent hip-hop and rap artist. Built Different. Made Different. Real Pain. Real Grind. Real Results. No Limits.",
     "genre": ["Hip-Hop", "Rap", "Underground Hip-Hop"],
-    "album": {
-      "@type": "MusicAlbum",
-      "name": "It's My Turn",
-      "image": "https://darenegade.com/images/album-its-my-turn.png"
-    },
+    "album": [
+      {
+        "@type": "MusicAlbum",
+        "name": "To The Top",
+        "description": "Upcoming album from Da Renegade.",
+        "image": "https://darenegade.com/audio/To%20The%20Top/album%20cover.png"
+      },
+      {
+        "@type": "MusicAlbum",
+        "name": "It's My Turn",
+        "image": "https://darenegade.com/images/album-its-my-turn.png"
+      }
+    ],
     "sameAs": [
       "https://open.spotify.com/artist/018zJOrWMIjN6fXUm5zkap",
       "https://music.apple.com/us/artist/da-renegade/1840951623"
@@ -60,6 +68,14 @@
 
   <link rel="stylesheet" href="css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎤</text></svg>">
+
+  <!-- Site Manager Analytics & Event Tracker -->
+  <script
+    src="http://192.168.1.253:8080/tracker.js"
+    data-site-key="site_6653157d0e00"
+    data-collector="http://192.168.1.253:8080"
+    async>
+  </script>
 </head>
 
 <body>
@@ -78,10 +94,12 @@
       </button>
 
       <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="#to-the-top" class="nav__link">New Album</a></li>
         <li><a href="#music" class="nav__link">Music</a></li>
+        <li><a href="/thug-too-much/" class="nav__link">Free Album</a></li>
         <li><a href="#gallery" class="nav__link">Gallery</a></li>
         <li><a href="#videos" class="nav__link">Videos</a></li>
-        <li><a href="#about" class="nav__link">About</a></li>
+        <li><a href="/about/" class="nav__link">About</a></li>
         <li><a href="/epk" class="nav__link">Press / EPK</a></li>
         <li><a href="#contact" class="nav__link nav__link--cta">Booking</a></li>
       </ul>
@@ -106,8 +124,8 @@
         <p class="hero__tagline reveal">Built Different. <span class="accent-gold">Made Different.</span></p>
         <p class="hero__subtagline reveal">Independent hip-hop built from real struggle, relentless ambition and a refusal to follow the script.</p>
         <div class="hero__ctas reveal">
-          <a href="#music" class="btn btn--primary">
-            <i class="fas fa-play" aria-hidden="true"></i> Stream Now
+          <a href="#to-the-top" class="btn btn--primary">
+            <i class="fas fa-play" aria-hidden="true"></i> Preview To The Top
           </a>
           <a href="https://open.spotify.com/artist/018zJOrWMIjN6fXUm5zkap" class="btn btn--secondary" target="_blank" rel="noopener noreferrer">
             <i class="fab fa-spotify" aria-hidden="true"></i> Spotify
@@ -119,6 +137,47 @@
         <span class="hero__scroll-text">SCROLL</span>
         <i class="fas fa-chevron-down" aria-hidden="true"></i>
       </a>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         UPCOMING ALBUM — TO THE TOP
+    ════════════════════════════════════════════ -->
+    <section class="section upcoming" id="to-the-top" aria-labelledby="upcoming-heading">
+      <div class="upcoming__glow" aria-hidden="true"></div>
+      <div class="section__container upcoming__layout">
+        <div class="upcoming__cover reveal">
+          <span class="upcoming__stamp">COMING SOON</span>
+          <img src="/audio/To%20The%20Top/album%20cover.png" alt="To The Top — upcoming album by Da Renegade" width="1254" height="1254">
+        </div>
+
+        <div class="upcoming__content reveal">
+          <span class="section__label">THE NEXT CHAPTER</span>
+          <h2 class="upcoming__title" id="upcoming-heading">TO THE <span class="accent-gold">TOP</span></h2>
+          <p class="upcoming__lead">The climb is about to become a takeover.</p>
+          <p class="upcoming__copy">Da Renegade's upcoming album brings raw ambition, undeniable energy and the sound of an artist ready to break through. Get in early and hear the standout previews from the project built to be the next big thing.</p>
+
+          <div class="upcoming__tracks" aria-label="Featured tracks from To The Top">
+            <article class="preview-track">
+              <div class="preview-track__heading"><span class="preview-track__number">01</span><div><h3>Now They All On Me</h3><span>Featured preview</span></div></div>
+              <audio controls preload="none"><source src="/audio/To%20The%20Top/Now%20They%20All%20On%20Me.mp3" type="audio/mpeg"></audio>
+            </article>
+            <article class="preview-track">
+              <div class="preview-track__heading"><span class="preview-track__number">02</span><div><h3>Stayin' Lit</h3><span>Featured preview</span></div></div>
+              <audio controls preload="none"><source src="/audio/To%20The%20Top/Stayin%27%20Lit.mp3" type="audio/mpeg"></audio>
+            </article>
+            <article class="preview-track">
+              <div class="preview-track__heading"><span class="preview-track__number">03</span><div><h3>Same City</h3><span>Featured preview</span></div></div>
+              <audio controls preload="none"><source src="/audio/To%20The%20Top/Same%20City.mp3" type="audio/mpeg"></audio>
+            </article>
+            <article class="preview-track">
+              <div class="preview-track__heading"><span class="preview-track__number">04</span><div><h3>Playa' Baby</h3><span>Featured preview</span></div></div>
+              <audio controls preload="none"><source src="/audio/To%20The%20Top/Playa%27%20Baby.mp3" type="audio/mpeg"></audio>
+            </article>
+          </div>
+
+          <p class="upcoming__note"><i class="fas fa-bolt" aria-hidden="true"></i> Upcoming album · Exclusive first listen</p>
+        </div>
+      </div>
     </section>
 
     <!-- ═══════════════════════════════════════
@@ -403,7 +462,10 @@
             </div>
           </div>
 
-          <a href="#contact" class="btn btn--primary">Work With Me</a>
+          <div class="about__actions">
+            <a href="/about/" class="btn btn--primary">Read My Story</a>
+            <a href="#contact" class="btn btn--secondary">Work With Me</a>
+          </div>
         </div>
 
       </div>
@@ -511,7 +573,7 @@
           <a href="#music" class="footer__nav-link">Music</a>
           <a href="#gallery" class="footer__nav-link">Gallery</a>
           <a href="#videos" class="footer__nav-link">Videos</a>
-          <a href="#about" class="footer__nav-link">About</a>
+          <a href="/about/" class="footer__nav-link">About</a>
           <a href="#contact" class="footer__nav-link">Booking</a>
         </nav>
       </div>

@@ -1,0 +1,5 @@
+node_modules/
+
+# Raw, unsorted media dump — not referenced by the site, and contains a
+# 286MB file that exceeds GitHub's 100MB per-file limit.
+/Da Renegade/

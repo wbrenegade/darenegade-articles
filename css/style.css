@@ -379,6 +379,82 @@ ul  { list-style: none; }
 /* ─── MUSIC / PLATFORMS ──────────────────────────────────── */
 .music { background-color: var(--bg-secondary); }
 
+/* ─── UPCOMING ALBUM ─────────────────────────────────────── */
+.upcoming {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #0b0b0b 0%, #170d05 48%, #090909 100%);
+  border-top: 1px solid rgba(243,156,18,0.2);
+  border-bottom: 1px solid rgba(243,156,18,0.2);
+}
+.upcoming__glow {
+  position: absolute;
+  width: 650px;
+  height: 650px;
+  top: 50%;
+  left: 18%;
+  border-radius: 50%;
+  background: rgba(243,156,18,0.11);
+  filter: blur(110px);
+  transform: translate(-50%, -50%);
+  pointer-events: none;
+}
+.upcoming__layout {
+  position: relative;
+  display: grid;
+  grid-template-columns: minmax(280px, 0.8fr) minmax(420px, 1.2fr);
+  gap: clamp(3rem, 7vw, 7rem);
+  align-items: center;
+}
+.upcoming__cover {
+  position: relative;
+  box-shadow: 0 30px 80px rgba(0,0,0,0.65), 0 0 0 1px rgba(243,156,18,0.25);
+  transform: rotate(-2deg);
+}
+.upcoming__cover img { width: 100%; aspect-ratio: 1; object-fit: cover; }
+.upcoming__stamp {
+  position: absolute;
+  z-index: 2;
+  top: 1rem;
+  right: -1rem;
+  padding: 0.6rem 1rem;
+  background: var(--accent-red);
+  box-shadow: var(--shadow);
+  font-size: 0.7rem;
+  font-weight: 800;
+  letter-spacing: 0.18em;
+}
+.upcoming__title {
+  font-family: var(--font-display);
+  font-size: clamp(4.5rem, 10vw, 8.5rem);
+  line-height: 0.78;
+  letter-spacing: 0.015em;
+  margin: 0.25rem 0 1.5rem;
+}
+.upcoming__lead {
+  color: #fff;
+  font-size: clamp(1.15rem, 2vw, 1.5rem);
+  font-weight: 700;
+  margin-bottom: 0.65rem;
+}
+.upcoming__copy { max-width: 680px; color: var(--text-secondary); line-height: 1.75; }
+.upcoming__tracks { display: grid; grid-template-columns: 1fr 1fr; gap: 0.8rem; margin-top: 2rem; }
+.preview-track {
+  padding: 1rem;
+  background: rgba(255,255,255,0.045);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  transition: border-color var(--transition), transform var(--transition);
+}
+.preview-track:hover { border-color: var(--accent-gold); transform: translateY(-2px); }
+.preview-track__heading { display: flex; align-items: center; gap: 0.8rem; margin-bottom: 0.75rem; }
+.preview-track__number { font-family: var(--font-display); font-size: 1.8rem; color: var(--accent-gold); line-height: 1; }
+.preview-track h3 { font-size: 0.9rem; line-height: 1.2; }
+.preview-track__heading div span { color: var(--text-muted); font-size: 0.68rem; text-transform: uppercase; letter-spacing: 0.12em; }
+.preview-track audio { display: block; width: 100%; height: 36px; }
+.upcoming__note { margin-top: 1.25rem; color: var(--accent-gold); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.13em; text-transform: uppercase; }
+.upcoming__note i { margin-right: 0.4rem; }
+
 .platforms {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
@@ -599,6 +675,42 @@ ul  { list-style: none; }
   line-height: 1.8;
   font-size: 1rem;
 }
+.about__actions { display: flex; gap: 0.8rem; flex-wrap: wrap; }
+
+/* ─── BIOGRAPHY PAGE ─────────────────────────────────────── */
+.bio-hero {
+  position: relative;
+  min-height: 72vh;
+  display: flex;
+  align-items: flex-end;
+  overflow: hidden;
+  padding: 10rem 1.5rem 5rem;
+  background:
+    linear-gradient(90deg, rgba(5,5,5,0.96) 0%, rgba(5,5,5,0.72) 55%, rgba(5,5,5,0.45) 100%),
+    url('/images/gallery-street.jpg') center 38% / cover no-repeat;
+}
+.bio-hero::after { content: ''; position: absolute; inset: auto 0 0; height: 45%; background: linear-gradient(transparent, var(--bg-primary)); }
+.bio-hero__noise { position: absolute; inset: 0; background: radial-gradient(circle at 75% 30%, rgba(192,57,43,0.23), transparent 42%); }
+.bio-hero__content { position: relative; z-index: 2; width: 100%; max-width: 1200px; margin: 0 auto; }
+.bio-hero__title { font-family: var(--font-display); font-size: clamp(5rem, 14vw, 11rem); line-height: 0.77; letter-spacing: 0.015em; }
+.bio-hero__intro { margin-top: 1.6rem; font-size: clamp(1.1rem, 2.5vw, 1.6rem); color: var(--text-secondary); font-weight: 300; }
+.bio-story { background: var(--bg-primary); }
+.bio-story__grid { display: grid; grid-template-columns: minmax(260px, 0.72fr) minmax(450px, 1.28fr); gap: clamp(3rem, 7vw, 7rem); align-items: start; }
+.bio-story__portrait { position: sticky; top: 7rem; }
+.bio-story__portrait img { width: 100%; aspect-ratio: 4/5; object-fit: cover; filter: saturate(0.72) contrast(1.08); border: 1px solid var(--border-red); }
+.bio-story__portrait blockquote { position: relative; margin: -2.5rem 1rem 0; padding: 1.5rem; background: var(--accent-red-dim); box-shadow: var(--shadow); font-family: var(--font-display); font-size: 1.5rem; line-height: 1.15; letter-spacing: 0.03em; }
+.bio-story__copy .section__title { text-align: left; }
+.bio-story__copy > p { color: var(--text-secondary); font-size: 1.04rem; line-height: 1.9; margin-bottom: 1.4rem; }
+.bio-pullquote { position: relative; margin: 2.5rem 0; padding: 2rem 2rem 2rem 3rem; border-left: 4px solid var(--accent-gold); background: linear-gradient(90deg, rgba(243,156,18,0.1), transparent); }
+.bio-pullquote__mark { position: absolute; top: -0.55rem; left: 0.7rem; color: var(--accent-gold); font-family: Georgia, serif; font-size: 5rem; line-height: 1; opacity: 0.65; }
+.bio-pullquote p { position: relative; font-family: var(--font-display); font-size: clamp(1.8rem, 4vw, 3rem); line-height: 1.05; letter-spacing: 0.025em; }
+.bio-story__actions { display: flex; gap: 0.8rem; flex-wrap: wrap; margin-top: 2.2rem; }
+.bio-timeline { padding: 4rem 1.5rem; background: linear-gradient(135deg, var(--accent-red-dim), #160705); border-block: 1px solid var(--border-red); }
+.bio-timeline__grid { display: grid; grid-template-columns: repeat(4, 1fr); }
+.bio-milestone { min-height: 130px; padding: 1.5rem; border-right: 1px solid rgba(255,255,255,0.14); display: flex; flex-direction: column; justify-content: center; }
+.bio-milestone:last-child { border-right: 0; }
+.bio-milestone strong { color: var(--accent-gold); font-family: var(--font-display); font-size: clamp(2.5rem, 5vw, 4rem); line-height: 1; }
+.bio-milestone span { margin-top: 0.55rem; color: rgba(255,255,255,0.76); font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; }
 
 .about__stats {
   display: flex;
@@ -850,6 +962,10 @@ ul  { list-style: none; }
 
 /* ─── RESPONSIVE ─────────────────────────────────────────── */
 @media (max-width: 900px) {
+  .bio-story__grid { grid-template-columns: 1fr; }
+  .bio-story__portrait { position: relative; top: auto; max-width: 520px; margin: 0 auto; }
+  .bio-timeline__grid { grid-template-columns: 1fr 1fr; }
+  .bio-milestone:nth-child(2) { border-right: 0; }
   .about__grid {
     grid-template-columns: 1fr;
     gap: 3rem;
@@ -895,6 +1011,8 @@ ul  { list-style: none; }
   .nav__toggle { display: flex; z-index: 101; }
 
   .section { padding: 4rem 1.25rem; }
+  .bio-hero { min-height: 64vh; padding-bottom: 4rem; }
+  .bio-story__copy .section__title { font-size: 3rem; }
 
   .platforms { grid-template-columns: 1fr; }
 
@@ -1071,6 +1189,11 @@ ul  { list-style: none; }
 
 /* ─── GALLERY RESPONSIVE ─────────────────────────────────── */
 @media (max-width: 720px) {
+  .upcoming__layout { grid-template-columns: 1fr; gap: 3rem; }
+  .upcoming__cover { width: min(86vw, 480px); margin: 0 auto; }
+  .upcoming__content { text-align: center; }
+  .upcoming__copy { margin-inline: auto; }
+  .upcoming__tracks { text-align: left; }
   .gallery__grid {
     grid-template-columns: repeat(2, 1fr);
     grid-template-rows: auto;
@@ -1080,6 +1203,14 @@ ul  { list-style: none; }
     grid-row: span 1;
   }
   .release__album { display: none; }
+}
+
+@media (max-width: 520px) {
+  .upcoming__tracks { grid-template-columns: 1fr; }
+  .upcoming__title { font-size: clamp(4rem, 22vw, 6.5rem); }
+  .bio-timeline__grid { grid-template-columns: 1fr; }
+  .bio-milestone { min-height: 110px; border-right: 0; border-bottom: 1px solid rgba(255,255,255,0.14); }
+  .bio-milestone:last-child { border-bottom: 0; }
 }
 
 /* ─── REDUCED MOTION ─────────────────────────────────────── */

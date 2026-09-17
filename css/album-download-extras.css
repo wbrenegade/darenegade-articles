@@ -1,0 +1,40 @@
+.album-art--image {
+  display: block;
+  width: 100%;
+  height: auto;
+  padding: 0;
+  object-fit: cover;
+}
+
+.download--wav {
+  flex-wrap: wrap;
+}
+
+.download__parts {
+  display: flex !important;
+  flex-direction: row !important;
+  gap: 6px;
+  margin-left: auto;
+}
+
+.download__parts a {
+  padding: 7px 9px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  font-size: 0.65rem;
+  font-weight: 700;
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+}
+
+.download__parts a:hover {
+  background: var(--red);
+  border-color: var(--red);
+}
+
+@media (max-width: 420px) {
+  .download__parts {
+    width: 100%;
+    margin-left: 53px;
+  }
+}

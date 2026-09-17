@@ -51,6 +51,15 @@ const revealObserver = new IntersectionObserver((entries) => {
 
 document.querySelectorAll('.reveal').forEach(el => revealObserver.observe(el));
 
+/* Keep direct-listen previews focused on one song at a time. */
+document.querySelectorAll('audio').forEach(player => {
+  player.addEventListener('play', () => {
+    document.querySelectorAll('audio').forEach(other => {
+      if (other !== player) other.pause();
+    });
+  });
+});
+
 /* ─── SMOOTH SCROLL (fallback for older browsers) ───────── */
 document.querySelectorAll('a[href^="#"]').forEach(anchor => {
   anchor.addEventListener('click', (e) => {
