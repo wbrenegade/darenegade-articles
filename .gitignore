@@ -1,5 +1,14 @@
 node_modules/
 
+# Original Ricochet WAV masters stay local; publish the web-ready MP3 copies.
+/ricochet/*.wav
+
+# Preserve original camera exports locally; deploy the optimized web encodes.
+/media/*.mp4
+
 # Raw, unsorted media dump — not referenced by the site, and contains a
 # 286MB file that exceeds GitHub's 100MB per-file limit.
 /Da Renegade/
+
+# Incoming raw video drops (originals >100MB); web encodes live in /media/web.
+/ready/

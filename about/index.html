@@ -12,8 +12,39 @@
   <meta property="og:url" content="https://darenegade.com/about/">
   <meta property="og:title" content="My Story | Da Renegade">
   <meta property="og:description" content="From hard beginnings in Minneapolis to software success—and the passion behind the music.">
-  <meta property="og:image" content="https://darenegade.com/images/promo-magazine.jpg">
+  <meta property="og:image" content="https://darenegade.com/images/da-renegade-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Da Renegade, tattooed independent hip-hop artist, in an underground parking garage">
   <meta property="og:site_name" content="Da Renegade">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="My Story | Da Renegade">
+  <meta name="twitter:description" content="From hard beginnings in Minneapolis to software success—and the passion behind the music.">
+  <meta name="twitter:image" content="https://darenegade.com/images/da-renegade-og.jpg">
+  <meta name="twitter:image:alt" content="Da Renegade, tattooed independent hip-hop artist, in an underground parking garage">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfilePage",
+    "name": "My Story | Da Renegade",
+    "url": "https://darenegade.com/about/",
+    "mainEntity": {
+      "@type": "Person",
+      "name": "Da Renegade",
+      "url": "https://darenegade.com/about/",
+      "image": "https://darenegade.com/images/da-renegade-la-hoodie-portrait.jpg",
+      "description": "Independent hip-hop artist and software programmer from Minneapolis, based in Southern California. He creates music and develops the visual concepts, automotive projects, promotions, and digital presence behind his independent music venture.",
+      "jobTitle": ["Hip-Hop Artist", "Software Programmer", "Creative Entrepreneur"],
+      "knowsAbout": ["Hip-Hop", "Rap Music", "Software Programming", "Independent Music", "Automotive Design"],
+      "sameAs": [
+        "https://open.spotify.com/artist/018zJOrWMIjN6fXUm5zkap",
+        "https://music.apple.com/us/artist/da-renegade/1840951623"
+      ]
+    }
+  }
+  </script>
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -24,9 +55,9 @@
 
   <!-- Site Manager Analytics & Event Tracker -->
   <script
-    src="http://192.168.1.253:8080/tracker.js"
+    src="https://collector.autologiq.net/tracker.js"
     data-site-key="site_6653157d0e00"
-    data-collector="http://192.168.1.253:8080"
+    data-collector="https://collector.autologiq.net"
     async>
   </script>
 </head>
@@ -36,6 +67,7 @@
       <a href="/#hero" class="nav__logo" aria-label="Da Renegade home"><span class="nav__logo-text">DA RENEGADE</span></a>
       <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
       <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="/ricochet/" class="nav__link">Ricochet</a></li>
         <li><a href="/#to-the-top" class="nav__link">New Album</a></li>
         <li><a href="/#music" class="nav__link">Music</a></li>
         <li><a href="/thug-too-much/" class="nav__link">Free Album</a></li>
@@ -60,7 +92,10 @@
     <section class="section bio-story" aria-labelledby="story-heading">
       <div class="section__container bio-story__grid">
         <div class="bio-story__portrait reveal">
-          <img src="/images/promo-magazine.jpg" alt="Da Renegade portrait" loading="eager">
+          <picture>
+            <source type="image/webp" srcset="/images/da-renegade-la-hoodie-portrait-480.webp 480w, /images/da-renegade-la-hoodie-portrait.webp 929w" sizes="(max-width: 900px) 100vw, 40vw">
+            <img src="/images/da-renegade-la-hoodie-portrait.jpg" alt="Tattooed hip-hop artist Da Renegade wearing a black LA hoodie and silver chain at golden hour in Los Angeles" width="929" height="1340" loading="eager" fetchpriority="high">
+          </picture>
           <blockquote>“The past shaped me. It never got to define my ceiling.”</blockquote>
         </div>
 
@@ -80,6 +115,8 @@
           </div>
 
           <p>Music gives me a place to tell the truth without cleaning up the edges. It lets me turn struggle, ambition, pain, growth and experience into something people can feel. There is no industry fantasy behind it and no need to chase validation. I create because the process means something to me.</p>
+
+          <p>My music venture is independent by design. I build each release as part of a bigger creative world: the songs, visual concepts, automotive projects, promotional campaigns and digital presence all move together. I bring the same focus I learned in software programming to shaping that world, while keeping the music rooted in my own story and vision.</p>
 
           <p>Da Renegade is more than a stage name. It represents refusing to let where I started decide where I finish. My story is proof that a person can come from chaos, change direction and build life on their own terms. The music is the sound of that freedom.</p>
 

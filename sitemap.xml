@@ -1,27 +1,179 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://darenegade.com/</loc>
-    <lastmod>2026-07-22</lastmod>
-    <changefreq>monthly</changefreq>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-la-hoodie-portrait.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-tattoos-parking-garage.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-graffiti-alley-green-hoodie.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-live-performance-stage.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-music-video-still.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-fan-meet-and-greet.jpg</image:loc>
+    </image:image>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/lv_0_20261116112810.jpg</video:thumbnail_loc>
+      <video:title>Most Wanted | Da Renegade (Official Visualizer)</video:title>
+      <video:description>Official visualizer for Most Wanted by independent hip-hop artist Da Renegade.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/lv_0_20261116112810.mp4</video:content_loc>
+      <video:duration>176</video:duration>
+      <video:publication_date>2026-11-16</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/2026-11-13-154512968.jpg</video:thumbnail_loc>
+      <video:title>Da Renegade Live: On the Road Recap</video:title>
+      <video:description>Live performance recap of rapper Da Renegade: festival stages, packed crowds, and fans.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/2026-11-13-154512968.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-11-13</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/lv_0_20261026174201.jpg</video:thumbnail_loc>
+      <video:title>Da Renegade Live on Stage</video:title>
+      <video:description>Short clip of Da Renegade performing live on stage with his crew.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/lv_0_20261026174201.mp4</video:content_loc>
+      <video:duration>14</video:duration>
+      <video:publication_date>2026-10-26</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/lv_0_20261012193719.jpg</video:thumbnail_loc>
+      <video:title>All Alone | Da Renegade Short Music Video</video:title>
+      <video:description>A vertical short-form music video from Da Renegade.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/lv_0_20261012193719.mp4</video:content_loc>
+      <video:duration>42</video:duration>
+      <video:publication_date>2026-10-12</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/lv_0_20261009195823.jpg</video:thumbnail_loc>
+      <video:title>Da Renegade In the Woods | Vertical Lyric Clip</video:title>
+      <video:description>Vertical lyric clip of Da Renegade filmed in the woods.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/lv_0_20261009195823.mp4</video:content_loc>
+      <video:duration>24</video:duration>
+      <video:publication_date>2026-10-09</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/2026-10-11-164458658.jpg</video:thumbnail_loc>
+      <video:title>Da Renegade Outdoor Music Video</video:title>
+      <video:description>An outdoor performance visual with Da Renegade among the trees.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/2026-10-11-164458658.mp4</video:content_loc>
+      <video:duration>55</video:duration>
+      <video:publication_date>2026-10-11</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/2026-10-04-131222980.jpg</video:thumbnail_loc>
+      <video:title>Da Renegade Cinematic Music Video</video:title>
+      <video:description>A cinematic close-up music video featuring Da Renegade.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/2026-10-04-131222980.mp4</video:content_loc>
+      <video:duration>69</video:duration>
+      <video:publication_date>2026-10-04</video:publication_date>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/lv_0_20260930095136.jpg</video:thumbnail_loc>
+      <video:title>Da Renegade Late-Night Music Visual</video:title>
+      <video:description>A late-night visual sequence from Da Renegade.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/lv_0_20260930095136.mp4</video:content_loc>
+      <video:duration>72</video:duration>
+      <video:publication_date>2026-09-30</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://darenegade.com/ricochet/</loc>
+    <lastmod>2026-10-14</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.9</priority>
   </url>
   <url>
     <loc>https://darenegade.com/thug-too-much/</loc>
-    <lastmod>2026-08-03</lastmod>
+    <lastmod>2026-10-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.9</priority>
   </url>
   <url>
     <loc>https://darenegade.com/about/</loc>
-    <lastmod>2026-08-30</lastmod>
+    <lastmod>2026-11-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-la-hoodie-portrait.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-tattoos-parking-garage.jpg</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://darenegade.com/epk/</loc>
+    <lastmod>2026-11-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-la-hoodie-portrait.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-tattoos-parking-garage.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-graffiti-alley-green-hoodie.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-live-performance-stage.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-music-video-still.jpg</image:loc>
+    </image:image>
+    <image:image>
+      <image:loc>https://darenegade.com/images/da-renegade-fan-meet-and-greet.jpg</image:loc>
+    </image:image>
   </url>
   <url>
     <loc>https://darenegade.com/news/</loc>
-    <lastmod>2026-09-17</lastmod>
+    <lastmod>2026-11-18</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://darenegade.com/news/articles/2026-11-16-most-wanted-visualizer/</loc>
+    <lastmod>2026-11-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/lv_0_20261116112810.jpg</video:thumbnail_loc>
+      <video:title>Most Wanted | Da Renegade (Official Visualizer)</video:title>
+      <video:description>Official visualizer for Most Wanted by independent hip-hop artist Da Renegade.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/lv_0_20261116112810.mp4</video:content_loc>
+      <video:duration>176</video:duration>
+      <video:publication_date>2026-11-16</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://darenegade.com/news/articles/2026-11-13-live-on-the-road-recap/</loc>
+    <lastmod>2026-11-13</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
+    <video:video>
+      <video:thumbnail_loc>https://darenegade.com/media/posters/2026-11-13-154512968.jpg</video:thumbnail_loc>
+      <video:title>Da Renegade Live: On the Road Recap</video:title>
+      <video:description>Live performance recap of rapper Da Renegade: festival stages, packed crowds, and fans.</video:description>
+      <video:content_loc>https://darenegade.com/media/web/2026-11-13-154512968.mp4</video:content_loc>
+      <video:duration>107</video:duration>
+      <video:publication_date>2026-11-13</video:publication_date>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://darenegade.com/news/articles/2026-09-21-to-the-top-album-buzz/</loc>
+    <lastmod>2026-09-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.6</priority>
   </url>
 </urlset>

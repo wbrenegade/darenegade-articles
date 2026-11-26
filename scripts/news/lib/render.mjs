@@ -6,6 +6,7 @@ const NAV = `
       <a href="/#hero" class="nav__logo" aria-label="Da Renegade home"><span class="nav__logo-text">DA RENEGADE</span></a>
       <button class="nav__toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false"><span></span><span></span><span></span></button>
       <ul class="nav__links" id="navLinks" role="list">
+        <li><a href="/ricochet/" class="nav__link">Ricochet</a></li>
         <li><a href="/#to-the-top" class="nav__link">New Album</a></li>
         <li><a href="/#music" class="nav__link">Music</a></li>
         <li><a href="/thug-too-much/" class="nav__link">Free Album</a></li>
@@ -49,9 +50,9 @@ const HEAD_ASSETS = `
 
   <!-- Site Manager Analytics & Event Tracker -->
   <script
-    src="http://192.168.1.253:8080/tracker.js"
+    src="https://collector.autologiq.net/tracker.js"
     data-site-key="site_6653157d0e00"
-    data-collector="http://192.168.1.253:8080"
+    data-collector="https://collector.autologiq.net"
     async>
   </script>`;
 
@@ -80,7 +81,7 @@ export function renderArticlePage(article) {
       description: article.metaDescription,
       datePublished: article.publishedDate,
       dateModified: article.publishedDate,
-      image: `${SITE_URL}/images/promo-magazine.jpg`,
+      image: `${SITE_URL}/images/da-renegade-og.jpg`,
       mainEntityOfPage: { '@type': 'WebPage', '@id': url },
       author: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
       publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
@@ -103,14 +104,18 @@ export function renderArticlePage(article) {
   <meta property="og:url" content="${url}">
   <meta property="og:title" content="${esc(article.seoTitle)}">
   <meta property="og:description" content="${esc(article.metaDescription)}">
-  <meta property="og:image" content="${SITE_URL}/images/promo-magazine.jpg">
+  <meta property="og:image" content="${SITE_URL}/images/da-renegade-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Da Renegade, tattooed independent hip-hop artist, in an underground parking garage">
   <meta property="og:site_name" content="${SITE_NAME}">
   <meta property="article:published_time" content="${article.publishedDate}">
 
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="${esc(article.seoTitle)}">
   <meta name="twitter:description" content="${esc(article.metaDescription)}">
-  <meta name="twitter:image" content="${SITE_URL}/images/promo-magazine.jpg">
+  <meta name="twitter:image" content="${SITE_URL}/images/da-renegade-og.jpg">
+  <meta name="twitter:image:alt" content="Da Renegade, tattooed independent hip-hop artist, in an underground parking garage">
 
   <script type="application/ld+json">
 ${jsonLd}
@@ -187,7 +192,10 @@ export function renderNewsIndex(articles) {
   <meta property="og:url" content="${SITE_URL}/news/">
   <meta property="og:title" content="Hip-Hop &amp; Rap News | ${SITE_NAME}">
   <meta property="og:description" content="Daily hip-hop and rap news roundups and commentary from ${SITE_NAME}.">
-  <meta property="og:image" content="${SITE_URL}/images/promo-magazine.jpg">
+  <meta property="og:image" content="${SITE_URL}/images/da-renegade-og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Da Renegade, tattooed independent hip-hop artist, in an underground parking garage">
   <meta property="og:site_name" content="${SITE_NAME}">
 ${HEAD_ASSETS}
 </head>

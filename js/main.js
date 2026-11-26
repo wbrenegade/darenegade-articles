@@ -147,7 +147,7 @@ if (contactForm) {
 
     const endpoint = contactForm.getAttribute('action');
     if (!endpoint) {
-      showFormMessage('This form isn\'t connected yet — please email booking@darenegade.com directly.', 'error');
+      showFormMessage('This form isn\'t connected yet — please email wbrenegade420@gmail.com directly.', 'error');
       return;
     }
 
@@ -170,7 +170,7 @@ if (contactForm) {
       }
     } catch (err) {
       btn.innerHTML = originalText;
-      showFormMessage('Something went wrong — please email booking@darenegade.com directly.', 'error');
+      showFormMessage('Something went wrong — please email wbrenegade420@gmail.com directly.', 'error');
     } finally {
       setTimeout(() => {
         btn.disabled = false;

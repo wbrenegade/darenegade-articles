@@ -1,0 +1,65 @@
+.ricochet-page {
+  --ricochet-ink: #f4f0f8;
+  --ricochet-muted: #aaa4b2;
+  --ricochet-line: rgba(255, 255, 255, 0.14);
+  --ricochet-pink: #e648b2;
+  --ricochet-lime: #d1f56a;
+  color: var(--ricochet-ink);
+  background: #09080b;
+}
+
+.ricochet-hero {
+  padding: 9rem clamp(1.25rem, 5vw, 5rem) 6rem;
+  background: radial-gradient(ellipse at 76% 32%, rgba(115, 48, 126, 0.26), transparent 42%), linear-gradient(120deg, #09080b 32%, #17111b 100%);
+}
+
+.ricochet-hero__inner {
+  width: min(1160px, 100%);
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: minmax(250px, 0.92fr) minmax(300px, 1.08fr);
+  gap: clamp(2rem, 6vw, 5.5rem);
+  align-items: center;
+}
+
+.ricochet-cover { margin: 0; }
+.ricochet-cover img { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; border: 1px solid var(--ricochet-line); box-shadow: 0 24px 70px rgba(0, 0, 0, 0.55); }
+.ricochet-cover figcaption { margin-top: 0.75rem; color: var(--ricochet-muted); font-size: 0.68rem; font-weight: 700; letter-spacing: 0.16em; }
+.ricochet-kicker { margin: 0 0 1rem; color: var(--ricochet-lime); font-size: 0.72rem; font-weight: 700; letter-spacing: 0.16em; }
+.ricochet-intro h1 { margin: 0; font-family: var(--font-display, 'Bebas Neue', sans-serif); font-size: clamp(5rem, 12vw, 10rem); line-height: 0.84; }
+.ricochet-claim { margin: 1.35rem 0 0; color: var(--ricochet-pink); font-family: var(--font-display, 'Bebas Neue', sans-serif); font-size: clamp(2rem, 4vw, 3.2rem); line-height: 1; }
+.ricochet-copy { max-width: 570px; margin: 1.25rem 0 1.6rem; color: #c7c1cd; font-size: 1.02rem; line-height: 1.8; }
+.ricochet-byline { margin: 0.8rem 0 0; color: var(--ricochet-muted); font-size: 0.78rem; }
+
+.ricochet-tracks { padding: 5.5rem clamp(1.25rem, 5vw, 5rem); background: #100e12; border-block: 1px solid var(--ricochet-line); }
+.ricochet-tracks__inner { width: min(1120px, 100%); margin: 0 auto; }
+.ricochet-tracks__heading { display: flex; justify-content: space-between; align-items: end; gap: 2rem; margin-bottom: 2rem; }
+.ricochet-tracks__heading h2, .ricochet-about h2 { margin: 0; font-family: var(--font-display, 'Bebas Neue', sans-serif); font-size: clamp(2.8rem, 6vw, 5rem); line-height: 0.95; }
+.ricochet-tracks__heading h2 span { color: var(--ricochet-pink); }
+.ricochet-tracks__heading > p { max-width: 310px; margin: 0 0 0.3rem; color: var(--ricochet-muted); font-size: 0.9rem; line-height: 1.65; }
+.ricochet-tracklist { margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--ricochet-line); }
+.ricochet-tracklist li { display: grid; grid-template-columns: minmax(130px, 0.7fr) minmax(180px, 1fr) 42px; gap: 1.25rem; align-items: center; min-height: 78px; padding: 0.75rem 0.25rem; border-bottom: 1px solid var(--ricochet-line); }
+.ricochet-tracklist h3 { margin: 0; font-size: 0.96rem; font-weight: 600; }
+.ricochet-tracklist audio { width: 100%; height: 38px; }
+.ricochet-tracklist a { color: var(--ricochet-lime); font-size: 0.7rem; font-weight: 700; letter-spacing: 0.1em; text-align: right; text-decoration-thickness: 1px; text-underline-offset: 4px; }
+.ricochet-tracklist a:hover { color: #fff; }
+
+.ricochet-about { padding: 5rem clamp(1.25rem, 5vw, 5rem); background: #09080b; }
+.ricochet-about > div { width: min(800px, 100%); margin: 0 auto; }
+.ricochet-about h2 { margin-bottom: 1.5rem; }
+.ricochet-about p:not(.ricochet-kicker) { color: #c7c1cd; line-height: 1.8; }
+.ricochet-about__link { display: inline-flex; gap: 0.5rem; margin-top: 0.75rem; color: var(--ricochet-lime); font-weight: 700; text-decoration: none; }
+.ricochet-about__link:hover { color: #fff; }
+
+@media (max-width: 720px) {
+  .ricochet-hero { padding-top: 7rem; }
+  .ricochet-hero__inner { grid-template-columns: 1fr; max-width: 500px; gap: 2rem; }
+  .ricochet-cover { max-width: 430px; }
+  .ricochet-intro h1 { font-size: clamp(5.3rem, 22vw, 8rem); }
+  .ricochet-tracks__heading { display: block; }
+  .ricochet-tracks__heading > p { margin-top: 1rem; }
+  .ricochet-tracklist li { grid-template-columns: minmax(0, 1fr) 44px; gap: 0.6rem 1rem; padding-block: 1rem; }
+  .ricochet-tracklist h3 { grid-column: 1; }
+  .ricochet-tracklist audio { grid-column: 1; grid-row: 2; }
+  .ricochet-tracklist li > a { grid-column: 2; grid-row: 1 / span 2; }
+}

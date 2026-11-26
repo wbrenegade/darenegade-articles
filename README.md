@@ -31,7 +31,7 @@ Open `index.html` and replace every `REPLACE_WITH_*` placeholder:
 | `REPLACE_WITH_YOUTUBE` | Your YouTube handle (e.g. `DaRenegade`) |
 | `REPLACE_WITH_INSTAGRAM` | Your Instagram handle |
 | `REPLACE_WITH_TWITTER` | Your Twitter/X handle |
-| `booking@darenegade.com` | Your real booking email |
+| `wbrenegade420@gmail.com` | Your real booking email |
 
 Also update the **Latest Drop** section with your actual song/album title.
 
